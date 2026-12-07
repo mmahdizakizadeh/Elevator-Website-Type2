@@ -105,8 +105,8 @@ img {
 }
 
 :root[data-theme="dark"] .theme-toggle {
-  background: #263b4e;
-  border-color: #40576b;
+  background: #ffffff;
+  border-color: #d9e0e5;
   color: #f4f6f8;
 }
 
