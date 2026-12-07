@@ -92,6 +92,34 @@ img {
   display: block;
   max-width: 100%;
 }
+
+.theme-toggle {
+  background: var(--color-surface);
+  border-color: var(--color-line);
+  color: var(--color-text);
+  transition:
+    background var(--transition-normal),
+    border-color var(--transition-normal),
+    color var(--transition-normal),
+    transform var(--transition-fast);
+}
+
+:root[data-theme="dark"] .theme-toggle {
+  background: #263b4e;
+  border-color: #40576b;
+  color: #f4f6f8;
+}
+
+:root[data-theme="light"] .theme-toggle {
+  background: #ffffff;
+  border-color: #d9e0e5;
+  color: #1b2c3b;
+}
+
+.theme-toggle:hover {
+  border-color: var(--color-accent);
+}
+
 .container {
   width: min(var(--container-width), calc(100% - 64px));
   margin-inline: auto;
