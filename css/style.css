@@ -105,8 +105,8 @@ img {
 }
 
 :root[data-theme="dark"] .theme-toggle {
-  background: #263b4e;
-  border-color: #40576b;
+  background: #ffffff;
+  border-color: #d9e0e5;
   color: #f4f6f8;
 }
 
@@ -134,6 +134,7 @@ img {
 .section-soft {
   background: var(--color-surface-soft);
 }
+
 .skip-link {
   position: fixed;
   top: 12px;
@@ -145,13 +146,16 @@ img {
   border-radius: 6px;
   transform: translateY(-160%);
 }
+
 .skip-link:focus {
   transform: translateY(0);
 }
+
 :focus-visible {
   outline: 3px solid var(--color-accent);
   outline-offset: 4px;
 }
+
 .site-header {
   height: var(--header-height);
   position: sticky;
@@ -175,13 +179,66 @@ img {
   justify-content: space-between;
   gap: 28px;
 }
+
 .brand {
   flex: 0 0 220px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-direction: row;
+  direction: ltr;
+  gap: 10px;
+  text-decoration: none;
 }
+
+.brand-logo {
+  display: block;
+  width: 44px;
+  height: auto;
+  flex: 0 0 44px;
+}
+
+.brand-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  direction: rtl;
+  text-align: right;
+  gap: 4px;
+  min-width: 0;
+}
+
+.logo-title {
+  color: #171717;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.logo-subtitle {
+  color: #687681;
+  font-family: inherit;
+  font-size: 8.5px;
+  font-weight: 500;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+:root[data-theme="dark"] .logo-title {
+  color: #f4f6f8;
+}
+
+:root[data-theme="dark"] .logo-subtitle {
+  color: #aab8c5;
+}
+
 .brand img {
   width: 220px;
   height: auto;
 }
+
 .primary-nav {
   display: flex;
   align-items: center;
