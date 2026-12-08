@@ -1006,23 +1006,28 @@ img {
   font-size: 14px;
   margin-top: 3px;
 }
+
 .contact-note {
   font-size: 10px;
   color: var(--color-muted);
   margin-top: 16px;
 }
+
 .site-footer {
   padding-top: 70px;
 }
+
 .footer-main {
   display: grid;
   grid-template-columns: 1.35fr 0.8fr 0.9fr 1fr;
   gap: 50px;
   padding-bottom: 55px;
 }
+
 .footer-brand img {
   width: 205px;
 }
+
 .footer-brand p,
 .footer-contact p {
   font-size: 11px;
@@ -1030,6 +1035,7 @@ img {
   color: var(--color-dark-muted);
   max-width: 260px;
 }
+
 .footer-title {
   display: block;
   color: var(--color-accent);
@@ -1037,26 +1043,31 @@ img {
   font-weight: 700;
   margin-bottom: 18px;
 }
+
 .footer-nav {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   gap: 8px;
 }
+
 .footer-nav a,
 .footer-contact > a {
   font-size: 11px;
   color: var(--color-dark-muted);
   transition: color var(--transition-fast);
 }
+
 .footer-nav a:hover,
 .footer-contact > a:hover {
   color: var(--color-accent);
 }
+
 .footer-contact > a span {
   margin-right: 8px;
   color: var(--color-accent);
 }
+
 .footer-bottom {
   min-height: 65px;
   border-top: 1px solid rgba(255, 255, 255, 0.17);
@@ -1067,9 +1078,11 @@ img {
   color: var(--color-dark-muted);
   font-size: 10px;
 }
+
 .footer-bottom a {
   color: var(--color-accent);
 }
+
 .reveal {
   opacity: 0;
   transform: translateY(22px);
@@ -1077,10 +1090,12 @@ img {
     opacity var(--transition-slow),
     transform var(--transition-slow);
 }
+
 .reveal.is-visible {
   opacity: 1;
   transform: translateY(0);
 }
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
